@@ -85,8 +85,8 @@
         ] ;
     ] ;
     rb:conformsToRdf11 true ;
-    rb:conformsToRdfStarDraft_20211217 true ;
+    rb:conformsToRdf12 true ;
     rb:usesGeneralizedRdfDatasets false ;
     rb:usesGeneralizedTriples false ;
-    rb:usesRdfStar false ;
+    rb:usesTripleTerms false ;
 .
